@@ -10,6 +10,14 @@
   },
   "repos": [
     {
+      "name": "GICguide",
+      "description": "Fan-made Black Matter planner for Galaxy Idle Clicker",
+      "html_url": "https://github.com/petandk/GICguide",
+      "stargazers_count": 0,
+      "fork": false,
+      "private": false
+    },
+    {
       "name": "dr-quine",
       "description": null,
       "html_url": "https://github.com/petandk/dr-quine",
