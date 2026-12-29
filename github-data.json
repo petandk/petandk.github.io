@@ -10,6 +10,14 @@
   },
   "repos": [
     {
+      "name": "LastFill",
+      "description": "Type logins from your phone's password manager on any computer, through an encrypted Bluetooth USB dongle",
+      "html_url": "https://github.com/petandk/LastFill",
+      "stargazers_count": 0,
+      "fork": false,
+      "private": false
+    },
+    {
       "name": "GICguide",
       "description": "Fan-made Black Matter planner for Galaxy Idle Clicker",
       "html_url": "https://github.com/petandk/GICguide",
