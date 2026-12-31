@@ -10,6 +10,14 @@
   },
   "repos": [
     {
+      "name": "PerBlueTage",
+      "description": "Battery levels of your wireless devices, on your Windows desktop. Native Rust, no Electron.",
+      "html_url": "https://github.com/petandk/PerBlueTage",
+      "stargazers_count": 0,
+      "fork": false,
+      "private": false
+    },
+    {
       "name": "LastFill",
       "description": "Type logins from your phone's password manager on any computer, through an encrypted Bluetooth USB dongle",
       "html_url": "https://github.com/petandk/LastFill",
